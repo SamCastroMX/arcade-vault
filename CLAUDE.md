@@ -31,3 +31,6 @@ There is no test setup in this repo yet (no test runner configured).
 ## Spec-driven workflow
 
 README.md notes this project follows a spec-driven design workflow using `/spec` and `/spec-impl` commands, based on the skills from `Klerith/fernando-skills` (installed via `npx skills@latest add Klerith/fernando-skills`). These skills are not currently installed in this repo — if asked to add a feature, check whether the user expects you to install/use that skill set first rather than implementing ad hoc.
+
+
+##Hola Mundo
